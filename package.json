@@ -41,6 +41,9 @@
     "vitepress": "^1.6.4",
     "vitepress-openapi": "^0.2.0"
   },
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev:server": "nodemon --ignore docs --ignore vendor --ignore client --ignore mobile --ignore data server/index.js",
     "dev:client": "cd client && yarn run dev",
